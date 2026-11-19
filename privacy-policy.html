@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Three Coins – Privacy Policy</title>
+<style>body{font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:760px;margin:0 auto;padding:28px 18px;color:#1d1630;background:#fff}h1{font-size:30px;margin:0 0 4px}h2{font-size:20px;margin:28px 0 6px}code{background:#f2eefb;padding:1px 5px;border-radius:4px}.note{background:#fff7d6;border:1px solid #f0d36b;padding:10px 12px;border-radius:8px}table{border-collapse:collapse;width:100%}td,th{border:1px solid #ddd;padding:6px 8px;text-align:left;vertical-align:top}</style></head><body>
+<h1>Three Coins – Privacy Policy</h1>
+<p>Last updated: [19 November 2026]. App: <b>Three Coins</b> (Android, package <code>com.threecoins.tabletop</code>). Developer: <b>[TAFA STUDIO]</b>, contact: <b>[ykulan83@gmail.com]</b>.</p>
+
+<h2>1. Playing without an account</h2>
+<p>You can play Three Coins without signing in. In that case the game sends nothing to our servers. Your settings, coin and glove colors, statistics, achievements and daily-challenge progress are stored only on your phone (app storage). They are deleted when you uninstall the app or clear its data.</p>
+
+<h2>2. Optional Google sign-in</h2>
+<p>If you choose <b>Sign in with Google</b>, we use Google Credential Manager and Firebase Authentication (Google LLC) to sign you in. We then process:</p>
+<table><tr><th>Data</th><th>Why</th><th>Where</th></tr>
+<tr><td>Firebase user ID</td><td>Identify your account</td><td>Firebase Authentication, Firebase Realtime Database</td></tr>
+<tr><td>Google display name</td><td>Show your name in your profile</td><td>Firebase Authentication, Firebase Realtime Database (<code>users/&lt;id&gt;/name</code>)</td></tr>
+<tr><td>Google e-mail address</td><td>Part of the Google sign-in record (not shown in the game)</td><td>Firebase Authentication</td></tr>
+<tr><td>Profile photo link</td><td>Your Profile screen. Shown to opponents and on the leaderboard <b>only if you turn on</b> “Show my Google photo” (off by default)</td><td>Firebase Authentication; if turned on also the match room and leaderboard (we store the link, not the image)</td></tr>
+<tr><td>Online results (wins, losses, wins this week)</td><td>Your profile and the leaderboard (visible to signed-in players: display name, wins, photo only if shared)</td><td>Firebase Realtime Database (<code>users</code>, <code>leaderboard</code>)</td></tr>
+<tr><td>Game progress backup (statistics, achievements, daily streak)</td><td>Restore your progress on a new phone</td><td>Firebase Realtime Database (<code>users/&lt;id&gt;/progress</code>)</td></tr>
+<tr><td>Chat settings: 18+ confirmation, accepted Terms version, photo setting, players you blocked</td><td>Run chat, blocking and photo sharing</td><td>Firebase Realtime Database (<code>users/&lt;id&gt;</code>)</td></tr></table>
+<p>All transfers are encrypted (HTTPS). We do not sell data, show ads, use analytics or advertising SDKs, or request location, contacts, camera or microphone. Google processes data as our service provider under its own terms: <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a>.</p>
+
+<h2>3. Online play</h2>
+<p>Online play is optional and needs Google sign-in. When you create, join or search for a match, a match room is stored in Firebase Realtime Database. It contains both players’ Firebase user IDs, the room code, whose turn it is, coin positions, flicks and the score. Your opponent sees your Google display name (and your photo only if you turned photo sharing on); your e-mail address is never shared.</p>
+<h2>3a. Chat, reports and blocking</h2>
+<p>In an online match you can send quick messages (ready-made phrases and emojis). Free typing is available only to players who confirm they are <b>18 or older</b> and accept the <a href="terms-of-use.html">Terms of Use</a>, and only when both players turned it on. Messages are stored in the match room with your user ID and the time. Links, e-mail addresses, phone numbers, social media handles and common insults are removed automatically before a message is sent and again when it is shown.</p>
+<p>When you <b>report</b> a player, we store your user ID, their user ID, the reason, the room code and the last 20 messages of that match so we can review it. Reports are visible only to us. We may disable chat or delete accounts that break the Terms of Use. When you <b>block</b> a player, their user ID is stored in your account so the app hides them and leaves matches with them.</p>
+<p> Room records are kept so a match can finish and results can be counted; you can ask us to delete them with your account (section 4).</p>
+
+<h2 id="delete-account">4. Delete your account and data</h2>
+<p><b>In the app:</b> Main menu → <b>PROFILE &amp; STATS</b> → <b>DELETE ACCOUNT</b> → <b>YES, DELETE</b>. This deletes your profile record (name, wins, losses) from our database and your Firebase sign-in account. Match rooms you played in are deleted when you ask by e-mail (below).</p>
+<p><b>Without the app:</b> send an e-mail to <b>[ykulan83@gmail.com]</b> with the subject <i>“Three Coins – delete my account”</i> from the Google address you signed in with. We delete your account and all associated data within <b>30 days</b> and confirm by e-mail.</p>
+<p>Data stored only on your phone is removed by uninstalling the app or clearing its storage.</p>
+
+<h2>5. Retention</h2>
+<p>Account data is kept until you delete your account. Match rooms with chat messages are kept up to 90 days. Reports are kept up to 1 year. Requests sent by e-mail are completed within 30 days.</p>
+
+<h2>6. Children</h2>
+<p>Three Coins is intended for adults (18+). Free chat is only for users who confirm they are 18 or older. If you believe a child is using online play or chat, report the player in the app or contact us and we will remove the account.</p>
+
+<h2>7. Changes and contact</h2>
+<p>We will post changes on this page and update the date above. Questions: <b>[ykulan83@gmail.com]</b>.</p>
+</body></html>
